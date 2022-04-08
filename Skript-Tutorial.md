@@ -1,0 +1,21 @@
+# Grobstruktur
+
+* Einführung
+** Was sind Metadaten?
+** Welche Arten von Metadaten gibt es?
+
+* Praktische Übung 1
+** Datensatz laden und betrachten
+*** Quiz mit Kahoot (Welche Metadaten sind hier sichtbar?)
+
+* Erste explorative Grobanalyse (Live mit Hilfe Colabs, Studis sollen mitprogrammieren)
+** Lassen sich Aussagen treffen/ wie Bspw: "Welche Ärzte haben wann Dienst"
+** Sind die Daten konsistent/gleichverteilt (Bsp: Lassen sich ungleichheiten in bestimmten Kategorien [Geschlecht/Hautfarbe/...] feststellen?)
+
+* Tiefe/Übergreifende Datenanalyse
+** Lassen sich neue Metadaten erzeugen? (Bsp: BMI aus gegebener Körpergröße und Gewicht errechnen)
+** Bestehen Korrelationen zwischen verschiedenen Daten? 
+*** Korrelationsanalyse
+*** PCA-Analyse 
+
+
