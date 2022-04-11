@@ -14,6 +14,10 @@
 
 3. Erste explorative Grobanalyse (Live mit Hilfe Colabs, Studis sollen mitprogrammieren)
 
+> Aggregation-Analysen
+
+> Bereinigung von Daten (Datenqualität berücksichtigt)
+
 > Lassen sich Aussagen treffen/ wie Bspw: "Welche Ärzte haben wann Dienst"
 
 > Sind die Daten konsistent/gleichverteilt (Bsp: Lassen sich ungleichheiten in bestimmten Kategorien [Geschlecht/Hautfarbe/...] feststellen?)
@@ -27,6 +31,13 @@
 
 > >  Korrelationsanalyse
 
-> > PCA-Analyse 
+> > PCA-Analyse
+
+5. (Archivierung)
+> Datenformate
+
+> Ort-Zeit
+
+> Nutzungsmanagement
 
 
