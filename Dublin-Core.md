@@ -48,5 +48,7 @@ Hinterlegen des Ressourcentitels (z.B. Dokumenttitel).
 
 
 
+***
+
 
 Source: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/2006-12-18/
